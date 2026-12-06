@@ -21,7 +21,7 @@
     "@tanstack/solid-virtual": "^3.13.49",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "dompurify": "^3.4.18",
+    "dompurify": "^3.5.0",
     "marked": "^18.2.1",
     "solid-hook-form": "^2.5.3",
     "solid-icons": "^1.2.0",
